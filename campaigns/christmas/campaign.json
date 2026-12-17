@@ -1,0 +1,65 @@
+{
+  "name": "Christmas",
+  "startsAt": "2026-12-01",
+  "endsAt": "2026-12-28",
+  "defaultTheme": "snowy_night",
+  "themes": [
+    "snowy_night",
+    "candy_cane",
+    "pine_gold",
+    "mulled_wine",
+    "frosted",
+    "fairy_lights",
+    "gingerbread",
+    "nordic_red"
+  ],
+  "fonts": [
+    "Mountains of Christmas",
+    "Berkshire Swash",
+    "Cinzel Decorative",
+    "Great Vibes"
+  ],
+  "themeSettings": {
+    "snowy_night": {
+      "fontFamily": "Mountains of Christmas",
+      "decoration": "snow"
+    },
+    "candy_cane": {
+      "fontFamily": "Berkshire Swash",
+      "decoration": "none",
+      "showBorder": true,
+      "borderWidth": 5,
+      "borderFill": "candyStripes"
+    },
+    "pine_gold": {
+      "fontFamily": "Cinzel Decorative",
+      "decoration": "baubles"
+    },
+    "mulled_wine": {
+      "fontFamily": "Great Vibes",
+      "decoration": "sparkles",
+      "textGlow": true
+    },
+    "frosted": {
+      "fontFamily": "Cinzel Decorative",
+      "decoration": "snowCap"
+    },
+    "fairy_lights": {
+      "fontFamily": "Mountains of Christmas",
+      "decoration": "lights",
+      "textGlow": true,
+      "roadGlow": true
+    },
+    "gingerbread": {
+      "fontFamily": "Berkshire Swash",
+      "decoration": "none",
+      "showBorder": true,
+      "borderWidth": 5,
+      "borderFill": "icing"
+    },
+    "nordic_red": {
+      "fontFamily": "Great Vibes",
+      "decoration": "snowflakes"
+    }
+  }
+}

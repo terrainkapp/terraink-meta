@@ -1,0 +1,318 @@
+{
+  "themes": {
+    "snowy_night": {
+      "name": "Snowy Night",
+      "description": {
+        "en": "Midnight blue with white roads under falling snow.",
+        "de": "Mitternachtsblau mit weißen Straßen unter fallendem Schnee.",
+        "es": "Azul medianoche con calles blancas bajo la nieve.",
+        "fr": "Bleu nuit aux routes blanches sous la neige qui tombe.",
+        "it": "Blu notte con strade bianche sotto la neve che cade.",
+        "ja": "降る雪の下、白い道路が走る真夜中の青。",
+        "nl": "Middernachtblauw met witte wegen onder vallende sneeuw.",
+        "pl": "Granat nocy z białymi drogami pod padającym śniegiem.",
+        "pt-br": "Azul meia-noite com ruas brancas sob a neve caindo.",
+        "tr": "Yağan karın altında beyaz yollarla gece mavisi.",
+        "zh": "午夜蓝底色，白色道路，雪花纷飞。",
+        "ar": "أزرق منتصف الليل وطرق بيضاء تحت الثلج المتساقط."
+      },
+      "ui": {
+        "bg": "#0F1B2D",
+        "text": "#F2F6FB"
+      },
+      "map": {
+        "land": "#13233A",
+        "landcover": "#172A44",
+        "water": "#0A1424",
+        "waterway": "#1B3352",
+        "parks": "#1A2F44",
+        "buildings": "#22385A",
+        "aeroway": "#1E3350",
+        "rail": "#9FB4CC",
+        "roads": {
+          "major": "#E8EEF7",
+          "minor_high": "#B9C8DB",
+          "minor_mid": "#7D93B0",
+          "minor_low": "#4F6684",
+          "path": "#364C69",
+          "outline": "#0F1B2D"
+        }
+      }
+    },
+    "candy_cane": {
+      "name": "Candy Cane",
+      "description": {
+        "en": "Cream paper with red roads in a striped frame.",
+        "de": "Cremefarbenes Papier mit roten Straßen im gestreiften Rahmen.",
+        "es": "Papel crema con calles rojas en un marco a rayas.",
+        "fr": "Papier crème aux routes rouges dans un cadre rayé.",
+        "it": "Carta color crema con strade rosse in una cornice a righe.",
+        "ja": "クリーム色の紙に赤い道路、ストライプの額縁。",
+        "nl": "Crèmekleurig papier met rode wegen in een gestreepte lijst.",
+        "pl": "Kremowy papier z czerwonymi drogami w pasiastej ramce.",
+        "pt-br": "Papel creme com ruas vermelhas numa moldura listrada.",
+        "tr": "Çizgili çerçevede kırmızı yollarla krem kâğıt.",
+        "zh": "奶油色纸张，红色道路，条纹边框。",
+        "ar": "ورق كريمي وطرق حمراء داخل إطار مخطط."
+      },
+      "ui": {
+        "bg": "#FBF7F2",
+        "text": "#B3121F",
+        "border": "#FFFFFF",
+        "borderLine": "#C8202F"
+      },
+      "map": {
+        "land": "#F6EFE6",
+        "landcover": "#EFE5D8",
+        "water": "#D6E4EE",
+        "waterway": "#C3D7E6",
+        "parks": "#EADFD3",
+        "buildings": "#EFE4D8",
+        "aeroway": "#EDE2D6",
+        "rail": "#D98C8C",
+        "roads": {
+          "major": "#C8202F",
+          "minor_high": "#D9545E",
+          "minor_mid": "#E6B7B2",
+          "minor_low": "#EFCFCB",
+          "path": "#F2DEDA",
+          "outline": "#FBF7F2"
+        }
+      }
+    },
+    "pine_gold": {
+      "name": "Pine & Gold",
+      "description": {
+        "en": "Deep pine green with golden roads and hanging baubles.",
+        "de": "Tiefes Tannengrün mit goldenen Straßen und hängenden Kugeln.",
+        "es": "Verde pino intenso con calles doradas y bolas colgantes.",
+        "fr": "Vert sapin profond, routes dorées et boules suspendues.",
+        "it": "Verde pino intenso con strade dorate e palline appese.",
+        "ja": "深い松の緑に金色の道路、吊るされたオーナメント。",
+        "nl": "Diep dennengroen met gouden wegen en hangende ballen.",
+        "pl": "Głęboka zieleń sosny ze złotymi drogami i wiszącymi bombkami.",
+        "pt-br": "Verde pinheiro profundo com ruas douradas e bolas penduradas.",
+        "tr": "Altın yollar ve asılı toplarla koyu çam yeşili.",
+        "zh": "深松绿底色，金色道路，悬挂彩球。",
+        "ar": "أخضر صنوبري داكن وطرق ذهبية وكرات معلّقة."
+      },
+      "ui": {
+        "bg": "#0F2A1F",
+        "text": "#E9CF8A"
+      },
+      "map": {
+        "land": "#12331F",
+        "landcover": "#163B25",
+        "water": "#0B2018",
+        "waterway": "#1A4A33",
+        "parks": "#1B4029",
+        "buildings": "#1F4630",
+        "aeroway": "#1D432C",
+        "rail": "#B8923F",
+        "roads": {
+          "major": "#D8B25A",
+          "minor_high": "#C2A35C",
+          "minor_mid": "#5E7F5C",
+          "minor_low": "#3F6B4E",
+          "path": "#2E5A3E",
+          "outline": "#0F2A1F"
+        }
+      }
+    },
+    "mulled_wine": {
+      "name": "Mulled Wine",
+      "description": {
+        "en": "Dark wine red with warm amber roads and sparkles.",
+        "de": "Dunkles Weinrot mit warmen Bernsteinstraßen und Funkeln.",
+        "es": "Rojo vino oscuro con calles ámbar cálidas y destellos.",
+        "fr": "Rouge vin sombre, routes ambrées et étincelles.",
+        "it": "Rosso vino scuro con strade ambra calde e scintille.",
+        "ja": "深いワインレッドに温かな琥珀色の道路ときらめき。",
+        "nl": "Donker wijnrood met warme amberkleurige wegen en glinsters.",
+        "pl": "Ciemna czerwień wina z ciepłymi bursztynowymi drogami i iskrami.",
+        "pt-br": "Vermelho vinho escuro com ruas âmbar quentes e brilhos.",
+        "tr": "Sıcak kehribar yollar ve parıltılarla koyu şarap kırmızısı.",
+        "zh": "深酒红底色，温暖琥珀色道路，点点闪光。",
+        "ar": "أحمر نبيذي داكن وطرق كهرمانية دافئة ولمعان."
+      },
+      "ui": {
+        "bg": "#2A0F17",
+        "text": "#F7C98F"
+      },
+      "map": {
+        "land": "#34121C",
+        "landcover": "#3A1520",
+        "water": "#1D0A10",
+        "waterway": "#4A1A28",
+        "parks": "#401A24",
+        "buildings": "#47202B",
+        "aeroway": "#44192A",
+        "rail": "#C77E54",
+        "roads": {
+          "major": "#F0A35E",
+          "minor_high": "#D98752",
+          "minor_mid": "#8E4A4C",
+          "minor_low": "#6B3340",
+          "path": "#522632",
+          "outline": "#2A0F17"
+        }
+      }
+    },
+    "frosted": {
+      "name": "Frosted",
+      "description": {
+        "en": "Icy pale blue with slate roads and a cap of snow.",
+        "de": "Eisiges Hellblau mit schiefergrauen Straßen und Schneedach.",
+        "es": "Azul hielo pálido con calles pizarra y un manto de nieve.",
+        "fr": "Bleu glacé pâle, routes ardoise et couche de neige.",
+        "it": "Azzurro ghiaccio con strade ardesia e un velo di neve.",
+        "ja": "氷のような淡い青にスレート色の道路と積雪。",
+        "nl": "IJzig lichtblauw met leigrijze wegen en een sneeuwrand.",
+        "pl": "Lodowy błękit z łupkowymi drogami i czapą śniegu.",
+        "pt-br": "Azul gelo claro com ruas ardósia e uma camada de neve.",
+        "tr": "Arduvaz yollar ve kar örtüsüyle buz mavisi.",
+        "zh": "冰蓝底色，石板色道路，顶部积雪。",
+        "ar": "أزرق جليدي فاتح وطرق رمادية وغطاء من الثلج."
+      },
+      "ui": {
+        "bg": "#EEF4F8",
+        "text": "#3F5A74"
+      },
+      "map": {
+        "land": "#E6EEF4",
+        "landcover": "#DDE8F0",
+        "water": "#C6D9E7",
+        "waterway": "#B3CCDF",
+        "parks": "#D9E6EE",
+        "buildings": "#DCE6EE",
+        "aeroway": "#D8E3EC",
+        "rail": "#9DB3C7",
+        "roads": {
+          "major": "#6F8AA3",
+          "minor_high": "#8AA2B8",
+          "minor_mid": "#B2C6D6",
+          "minor_low": "#C7D6E2",
+          "path": "#D3DFE8",
+          "outline": "#EEF4F8"
+        }
+      }
+    },
+    "fairy_lights": {
+      "name": "Fairy Lights",
+      "description": {
+        "en": "Night black with glowing golden roads and a light string.",
+        "de": "Nachtschwarz mit leuchtend goldenen Straßen und Lichterkette.",
+        "es": "Negro noche con calles doradas brillantes y luces de guirnalda.",
+        "fr": "Noir de nuit, routes dorées lumineuses et guirlande.",
+        "it": "Nero notte con strade dorate luminose e luci a filo.",
+        "ja": "夜の黒に光る金色の道路とストリングライト。",
+        "nl": "Nachtzwart met gloeiende gouden wegen en een lichtsnoer.",
+        "pl": "Nocna czerń ze świecącymi złotymi drogami i lampkami.",
+        "pt-br": "Preto noite com ruas douradas brilhantes e varal de luzes.",
+        "tr": "Parlayan altın yollar ve ışık zinciriyle gece siyahı.",
+        "zh": "夜黑底色，发光的金色道路，串串彩灯。",
+        "ar": "أسود ليلي وطرق ذهبية متوهجة وسلسلة أضواء."
+      },
+      "ui": {
+        "bg": "#101014",
+        "text": "#FFE2A8"
+      },
+      "map": {
+        "land": "#141418",
+        "landcover": "#18181D",
+        "water": "#0B0B0F",
+        "waterway": "#1D1D24",
+        "parks": "#1A1A1F",
+        "buildings": "#202027",
+        "aeroway": "#1C1C22",
+        "rail": "#8C7A55",
+        "roads": {
+          "major": "#FFC96B",
+          "minor_high": "#E0A95A",
+          "minor_mid": "#6E5B3C",
+          "minor_low": "#3A332A",
+          "path": "#2C2822",
+          "outline": "#101014"
+        }
+      }
+    },
+    "gingerbread": {
+      "name": "Gingerbread",
+      "description": {
+        "en": "Gingerbread brown with icing-white roads and an iced frame.",
+        "de": "Lebkuchenbraun mit zuckergussweißen Straßen und Zuckergussrahmen.",
+        "es": "Marrón jengibre con calles blanco glaseado y marco glaseado.",
+        "fr": "Brun pain d'épices, routes blanc glaçage et cadre glacé.",
+        "it": "Marrone pan di zenzero con strade bianco glassa e cornice glassata.",
+        "ja": "ジンジャーブレッドの茶色にアイシングの白い道路と額縁。",
+        "nl": "Peperkoekbruin met glazuurwitte wegen en een glazuurrand.",
+        "pl": "Piernikowy brąz z lukrowo białymi drogami i lukrową ramką.",
+        "pt-br": "Marrom gengibre com ruas branco glacê e moldura de glacê.",
+        "tr": "Krema beyazı yollar ve kremalı çerçeveyle zencefilli kurabiye kahvesi.",
+        "zh": "姜饼棕底色，糖霜白道路，糖霜边框。",
+        "ar": "بني خبز الزنجبيل وطرق بيضاء كالسكر وإطار مزيّن."
+      },
+      "ui": {
+        "bg": "#5A3621",
+        "text": "#FBF2E2"
+      },
+      "map": {
+        "land": "#643D25",
+        "landcover": "#6B4229",
+        "water": "#3F2516",
+        "waterway": "#4E2E1B",
+        "parks": "#6E4630",
+        "buildings": "#74492E",
+        "aeroway": "#70462C",
+        "rail": "#C9A27E",
+        "roads": {
+          "major": "#F6ECD9",
+          "minor_high": "#E3C9A6",
+          "minor_mid": "#A5714C",
+          "minor_low": "#85573A",
+          "path": "#774D33",
+          "outline": "#5A3621"
+        }
+      }
+    },
+    "nordic_red": {
+      "name": "Nordic Red",
+      "description": {
+        "en": "Bright Nordic red with white roads and snowflakes.",
+        "de": "Kräftiges nordisches Rot mit weißen Straßen und Schneeflocken.",
+        "es": "Rojo nórdico intenso con calles blancas y copos de nieve.",
+        "fr": "Rouge nordique vif, routes blanches et flocons.",
+        "it": "Rosso nordico acceso con strade bianche e fiocchi di neve.",
+        "ja": "鮮やかな北欧レッドに白い道路と雪の結晶。",
+        "nl": "Helder Scandinavisch rood met witte wegen en sneeuwvlokken.",
+        "pl": "Jaskrawa nordycka czerwień z białymi drogami i płatkami śniegu.",
+        "pt-br": "Vermelho nórdico vivo com ruas brancas e flocos de neve.",
+        "tr": "Beyaz yollar ve kar taneleriyle canlı İskandinav kırmızısı.",
+        "zh": "鲜亮北欧红底色，白色道路，雪花点缀。",
+        "ar": "أحمر شمالي زاهٍ وطرق بيضاء وندف ثلج."
+      },
+      "ui": {
+        "bg": "#A3161F",
+        "text": "#FFFFFF"
+      },
+      "map": {
+        "land": "#B01B25",
+        "landcover": "#A91A24",
+        "water": "#7E0F17",
+        "waterway": "#8F131C",
+        "parks": "#9A1720",
+        "buildings": "#B9252F",
+        "aeroway": "#A51A23",
+        "rail": "#F3C3C5",
+        "roads": {
+          "major": "#FBEEEE",
+          "minor_high": "#F2C9CB",
+          "minor_mid": "#D65A5F",
+          "minor_low": "#C23A40",
+          "path": "#B8303A",
+          "outline": "#A3161F"
+        }
+      }
+    }
+  }
+}
