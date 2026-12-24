@@ -58,8 +58,7 @@
       "decoration": "lights",
       "showBorder": true,
       "borderWidth": 5,
-      "textGlow": true,
-      "roadGlow": true
+      "textGlow": true
     },
     "gingerbread": {
       "fontFamily": "Berkshire Swash",
