@@ -42,41 +42,41 @@
     "candy_cane": {
       "name": "Candy Cane",
       "description": {
-        "en": "Cream paper with red roads in a striped frame.",
-        "de": "Cremefarbenes Papier mit roten Straßen im gestreiften Rahmen.",
-        "es": "Papel crema con calles rojas en un marco a rayas.",
-        "fr": "Papier crème aux routes rouges dans un cadre rayé.",
-        "it": "Carta color crema con strade rosse in una cornice a righe.",
-        "ja": "クリーム色の紙に赤い道路、ストライプの額縁。",
-        "nl": "Crèmekleurig papier met rode wegen in een gestreepte lijst.",
-        "pl": "Kremowy papier z czerwonymi drogami w pasiastej ramce.",
-        "pt-br": "Papel creme com ruas vermelhas numa moldura listrada.",
-        "tr": "Çizgili çerçevede kırmızı yollarla krem kâğıt.",
-        "zh": "奶油色纸张，红色道路，条纹边框。",
-        "ar": "ورق كريمي وطرق حمراء داخل إطار مخطط."
+        "en": "White paper with red roads and pink water in a striped frame.",
+        "de": "Weißes Papier mit roten Straßen und rosa Wasser im gestreiften Rahmen.",
+        "es": "Papel blanco con calles rojas y agua rosa en un marco a rayas.",
+        "fr": "Papier blanc, routes rouges et eau rose dans un cadre rayé.",
+        "it": "Carta bianca con strade rosse e acqua rosa in una cornice a righe.",
+        "ja": "白い紙に赤い道路とピンクの水辺、ストライプの額縁。",
+        "nl": "Wit papier met rode wegen en roze water in een gestreepte lijst.",
+        "pl": "Biały papier z czerwonymi drogami i różową wodą w pasiastej ramce.",
+        "pt-br": "Papel branco com ruas vermelhas e água rosa numa moldura listrada.",
+        "tr": "Çizgili çerçevede kırmızı yollar ve pembe suyla beyaz kâğıt.",
+        "zh": "白色纸张，红色道路，粉色水域，条纹边框。",
+        "ar": "ورق أبيض وطرق حمراء ومياه وردية داخل إطار مخطط."
       },
       "ui": {
-        "bg": "#FBF7F2",
-        "text": "#B3121F",
-        "border": "#FFFFFF",
-        "borderLine": "#C8202F"
+        "bg": "#FFFFFF",
+        "text": "#C8101E",
+        "border": "#D0121F",
+        "borderLine": "#D0121F"
       },
       "map": {
-        "land": "#F6EFE6",
-        "landcover": "#EFE5D8",
-        "water": "#D6E4EE",
-        "waterway": "#C3D7E6",
-        "parks": "#EADFD3",
-        "buildings": "#EFE4D8",
-        "aeroway": "#EDE2D6",
-        "rail": "#D98C8C",
+        "land": "#FFFFFF",
+        "landcover": "#FFF6F6",
+        "water": "#F9C6CE",
+        "waterway": "#F4AEB9",
+        "parks": "#FFECEE",
+        "buildings": "#FBE6E8",
+        "aeroway": "#FCE3E6",
+        "rail": "#D9606A",
         "roads": {
-          "major": "#C8202F",
-          "minor_high": "#D9545E",
-          "minor_mid": "#E6B7B2",
-          "minor_low": "#EFCFCB",
-          "path": "#F2DEDA",
-          "outline": "#FBF7F2"
+          "major": "#D0121F",
+          "minor_high": "#D62330",
+          "minor_mid": "#DF4A55",
+          "minor_low": "#E77E87",
+          "path": "#F0A8AE",
+          "outline": "#FFFFFF"
         }
       }
     },
